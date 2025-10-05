@@ -1,0 +1,55 @@
+=== Run information ===
+
+Scheme:       weka.associations.Apriori -N 20 -T 0 -C 0.6 -D 0.05 -U 1.0 -M 0.01 -S -1.0 -c -1
+Relation:     debs_agg_nominal-weka.filters.unsupervised.attribute.Remove-R1-weka.filters.unsupervised.attribute.ReplaceMissingValues-weka.filters.unsupervised.attribute.Remove-R7-12
+Instances:    503
+Attributes:   6
+              mf01_bin
+              mf02_bin
+              mf03_bin
+              pc13_bin
+              pc25_bin
+              res_bin
+=== Associator model (full training set) ===
+
+
+Apriori
+=======
+
+Minimum support: 0.3 (151 instances)
+Minimum metric <confidence>: 0.6
+Number of cycles performed: 14
+
+Generated sets of large itemsets:
+
+Size of set of large itemsets L(1): 14
+
+Size of set of large itemsets L(2): 26
+
+Size of set of large itemsets L(3): 14
+
+Size of set of large itemsets L(4): 1
+
+Best rules found:
+
+ 1. res_bin=Med 503 ==> pc25_bin=Med 503    <conf:(1)> lift:(1) lev:(0) [0] conv:(0)
+ 2. pc25_bin=Med 503 ==> res_bin=Med 503    <conf:(1)> lift:(1) lev:(0) [0] conv:(0)
+ 3. mf01_bin=High 168 ==> pc25_bin=Med 168    <conf:(1)> lift:(1) lev:(0) [0] conv:(0)
+ 4. mf01_bin=High 168 ==> res_bin=Med 168    <conf:(1)> lift:(1) lev:(0) [0] conv:(0)
+ 5. mf01_bin=Low 168 ==> pc25_bin=Med 168    <conf:(1)> lift:(1) lev:(0) [0] conv:(0)
+ 6. mf01_bin=Low 168 ==> res_bin=Med 168    <conf:(1)> lift:(1) lev:(0) [0] conv:(0)
+ 7. mf02_bin=High 168 ==> pc25_bin=Med 168    <conf:(1)> lift:(1) lev:(0) [0] conv:(0)
+ 8. mf02_bin=High 168 ==> res_bin=Med 168    <conf:(1)> lift:(1) lev:(0) [0] conv:(0)
+ 9. mf02_bin=Low 168 ==> pc25_bin=Med 168    <conf:(1)> lift:(1) lev:(0) [0] conv:(0)
+10. mf02_bin=Low 168 ==> res_bin=Med 168    <conf:(1)> lift:(1) lev:(0) [0] conv:(0)
+11. mf03_bin=Low 168 ==> pc25_bin=Med 168    <conf:(1)> lift:(1) lev:(0) [0] conv:(0)
+12. mf03_bin=Low 168 ==> res_bin=Med 168    <conf:(1)> lift:(1) lev:(0) [0] conv:(0)
+13. mf03_bin=High 168 ==> pc25_bin=Med 168    <conf:(1)> lift:(1) lev:(0) [0] conv:(0)
+14. mf03_bin=High 168 ==> res_bin=Med 168    <conf:(1)> lift:(1) lev:(0) [0] conv:(0)
+15. pc13_bin=Low 168 ==> pc25_bin=Med 168    <conf:(1)> lift:(1) lev:(0) [0] conv:(0)
+16. pc13_bin=Low 168 ==> res_bin=Med 168    <conf:(1)> lift:(1) lev:(0) [0] conv:(0)
+17. pc13_bin=High 168 ==> pc25_bin=Med 168    <conf:(1)> lift:(1) lev:(0) [0] conv:(0)
+18. pc13_bin=High 168 ==> res_bin=Med 168    <conf:(1)> lift:(1) lev:(0) [0] conv:(0)
+19. mf01_bin=High res_bin=Med 168 ==> pc25_bin=Med 168    <conf:(1)> lift:(1) lev:(0) [0] conv:(0)
+20. mf01_bin=High pc25_bin=Med 168 ==> res_bin=Med 168    <conf:(1)> lift:(1) lev:(0) [0] conv:(0)
+
